@@ -1,2 +1,3 @@
 # persvr-forkpr-lab
-persvr PoC lab - fork-PR deploy-preview log rendering (authorized bug bounty test harness)
+
+Authorized bug-bounty PoC harness for Netlify fork-PR deploy-preview log rendering. Test accounts only.
