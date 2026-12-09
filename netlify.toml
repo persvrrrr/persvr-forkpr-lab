@@ -1,0 +1,3 @@
+[build]
+  command = "echo persvr base build ok && mkdir -p dist && echo ok > dist/index.html"
+  publish = "dist"
